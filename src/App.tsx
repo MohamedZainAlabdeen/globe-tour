@@ -1,10 +1,26 @@
-// Temporary toolchain check so we can prove the build works.
-// TODO(phase-3): remove; routing and i18n replace this component, and all
-// user-facing text must come from i18n files (R10).
+import { Rocket } from "lucide-react";
+import { motion } from "motion/react";
+import { Route, Routes } from "react-router";
+import { cn } from "@/lib/utils";
+
+function Home() {
+  return (
+    <main className="grid min-h-screen place-items-center">
+      <motion.h1
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        className={cn("flex items-center gap-3 text-4xl font-bold")}
+      >
+        <Rocket /> Ready
+      </motion.h1>
+    </main>
+  );
+}
+
 export function App() {
   return (
-    <main>
-      <h1>Toolchain check</h1>
-    </main>
+    <Routes>
+      <Route path="/" element={<Home />} />
+    </Routes>
   );
 }
