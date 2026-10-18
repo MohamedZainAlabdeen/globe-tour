@@ -1,7 +1,7 @@
 import type { ComponentProps, ReactNode } from "react";
 import { cva, type VariantProps } from "class-variance-authority";
 import { ArrowUpLeft } from "lucide-react";
-import { Link } from "react-router";
+import { AppLink } from './app-link';
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
@@ -28,21 +28,21 @@ const buttonVariants = cva(
 );
 
 type ButtonProps = VariantProps<typeof buttonVariants> & {
-  arrow?: boolean;
-  className?: string;
-  children: ReactNode;
+  arrow?: boolean
+  className?: string
+  children: ReactNode
 } & (
-    | ({ to: string } & Omit<
-        ComponentProps<typeof Link>,
-        "to" | "className" | "children"
+    | ({ href: string } & Omit<
+        ComponentProps<'a'>,
+        'href' | 'className' | 'children'
       >)
-    | ({ to?: undefined } & Omit<
-        ComponentProps<"button">,
-        "className" | "children"
+    | ({ href?: undefined } & Omit<
+        ComponentProps<'button'>,
+        'className' | 'children'
       >)
-  );
+  )
 
-/** Renders a router Link when `to` is set (absolute URLs become plain anchors), otherwise a button. */
+/** Renders a link when `href` is set, otherwise a native button. */
 export function Button({
   variant,
   size,
@@ -52,7 +52,7 @@ export function Button({
   children,
   ...props
 }: ButtonProps) {
-  const classes = cn(buttonVariants({ variant, size, fullWidth }), className);
+  const classes = cn(buttonVariants({ variant, size, fullWidth }), className)
   const content = (
     <>
       {children}
@@ -63,19 +63,19 @@ export function Button({
         />
       )}
     </>
-  );
+  )
 
-  if (props.to !== undefined) {
+  if (props.href !== undefined) {
     return (
-      <Link className={classes} {...props}>
+      <AppLink className={classes} {...props}>
         {content}
-      </Link>
-    );
+      </AppLink>
+    )
   }
 
   return (
     <button type="button" className={classes} {...props}>
       {content}
     </button>
-  );
+  )
 }
