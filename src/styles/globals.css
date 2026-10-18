@@ -1,5 +1,68 @@
 @import "tailwindcss";
 
-html {
-  scroll-behavior: smooth;
+@font-face {
+  font-family: "Expo Arabic";
+  src: url("../assets/fonts/expo-arabic-medium.ttf") format("truetype");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cairo";
+  src: url("../assets/fonts/cairo-variable.ttf") format("truetype");
+  font-weight: 200 1000;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Alyamama";
+  src: url("../assets/fonts/alyamama-semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Expo Arabic", ui-sans-serif, system-ui, sans-serif;
+  --font-cairo: "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --font-alyamama: "Alyamama", ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand: #d99b46;
+  --color-brand-hover: color-mix(in oklab, var(--color-brand) 85%, black);
+  --color-brand-soft: color-mix(in oklab, var(--color-brand) 10%, transparent);
+  --color-accent: #1eb88e;
+  --color-accent-alt: #00d084;
+  --color-surface: #f8f8f8;
+  --color-muted: #717171;
+  --color-ink: #3a3a3a;
+  --color-ink-strong: #0f0f0f;
+
+  --shadow-card: 0 4px 24px rgb(0 0 0 / 8%);
+
+  /* Max content width, used as max-w-page */
+  --container-page: 81.5rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    @apply text-ink bg-white font-sans antialiased;
+    overflow-x: clip;
+  }
+
+  :focus-visible {
+    @apply outline-brand outline-2 outline-offset-2;
+  }
+
+  ::selection {
+    background: var(--color-brand-soft);
+  }
 }
