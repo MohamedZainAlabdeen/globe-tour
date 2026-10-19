@@ -1,26 +1,12 @@
-import { Rocket } from "lucide-react";
-import { motion } from "motion/react";
-import { Route, Routes } from "react-router";
-import { cn } from "@/lib/utils";
+import { Footer } from "@/components/layout/footer";
+import { Header } from "@/components/layout/header";
 
-function Home() {
+export default function App() {
   return (
-    <main className="grid min-h-screen place-items-center">
-      <motion.h1
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        className={cn("flex items-center gap-3 text-4xl font-bold")}
-      >
-        <Rocket /> Ready
-      </motion.h1>
-    </main>
-  );
-}
-
-export function App() {
-  return (
-    <Routes>
-      <Route path="/" element={<Home />} />
-    </Routes>
+    <>
+      <Header />
+      <main id="main" className="bg-ink-strong min-h-[200vh]" />
+      <Footer />
+    </>
   );
 }

@@ -1,7 +1,7 @@
 import type { ComponentProps, ReactNode } from "react";
 import { cva, type VariantProps } from "class-variance-authority";
 import { ArrowUpLeft } from "lucide-react";
-import { AppLink } from './app-link';
+import { AppLink } from "./app-link";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
@@ -28,19 +28,19 @@ const buttonVariants = cva(
 );
 
 type ButtonProps = VariantProps<typeof buttonVariants> & {
-  arrow?: boolean
-  className?: string
-  children: ReactNode
+  arrow?: boolean;
+  className?: string;
+  children: ReactNode;
 } & (
     | ({ href: string } & Omit<
-        ComponentProps<'a'>,
-        'href' | 'className' | 'children'
+        ComponentProps<"a">,
+        "href" | "className" | "children"
       >)
     | ({ href?: undefined } & Omit<
-        ComponentProps<'button'>,
-        'className' | 'children'
+        ComponentProps<"button">,
+        "className" | "children"
       >)
-  )
+  );
 
 /** Renders a link when `href` is set, otherwise a native button. */
 export function Button({
@@ -52,7 +52,7 @@ export function Button({
   children,
   ...props
 }: ButtonProps) {
-  const classes = cn(buttonVariants({ variant, size, fullWidth }), className)
+  const classes = cn(buttonVariants({ variant, size, fullWidth }), className);
   const content = (
     <>
       {children}
@@ -63,19 +63,19 @@ export function Button({
         />
       )}
     </>
-  )
+  );
 
   if (props.href !== undefined) {
     return (
       <AppLink className={classes} {...props}>
         {content}
       </AppLink>
-    )
+    );
   }
 
   return (
     <button type="button" className={classes} {...props}>
       {content}
     </button>
-  )
+  );
 }
