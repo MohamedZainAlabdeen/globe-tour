@@ -13,6 +13,8 @@ const buttonVariants = cva(
           "bg-brand text-white shadow-sm hover:bg-brand-hover hover:shadow-md",
         soft: "bg-brand-soft text-brand hover:bg-brand hover:text-white",
         accent: "bg-accent/10 text-accent hover:bg-accent hover:text-white",
+        glass:
+          "border border-white/25 bg-white/10 text-white backdrop-blur hover:bg-white/20",
         outline:
           "border border-brand text-brand hover:bg-brand hover:text-white",
       },
