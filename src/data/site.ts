@@ -8,8 +8,13 @@ export type SocialLink = {
 
 export const site = {
   name: "Globe Tour",
-  description: "Globe Tour، وكالة أسفار في وجدة.",
+  description:
+    "وكالة أسفار بوجدة متخصصة في العمرة والحج والرحلات السياحية، نرافقكم في كل خطوة من التحضير إلى العودة.",
   credit: "Developed by MohamedZain",
+  contact: {
+    phones: ["+212 600 000 000", "+212 500 000 000"],
+    email: "contact@example.com",
+  },
 };
 
 export const socialLinks: SocialLink[] = [
@@ -23,5 +28,9 @@ export const socialLinks: SocialLink[] = [
     label: "Instagram",
     href: "https://www.instagram.com/",
   },
-  { platform: "whatsapp", label: "WhatsApp", href: "https://wa.me/" },
+  {
+    platform: "whatsapp",
+    label: "WhatsApp",
+    href: "https://wa.me/212600000000",
+  },
 ];

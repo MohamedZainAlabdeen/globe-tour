@@ -55,7 +55,11 @@ export function Footer() {
               <ul className="space-y-3">
                 {group.links.map((link) => (
                   <li key={link.href}>
-                    <AppLink href={link.href} className={linkClass}>
+                    <AppLink
+                      href={link.href}
+                      dir={link.ltr ? "ltr" : undefined}
+                      className={linkClass}
+                    >
                       {link.label}
                     </AppLink>
                   </li>
@@ -72,7 +76,11 @@ export function Footer() {
           <ul className="flex items-center gap-5">
             {legalLinks.map((link) => (
               <li key={link.label}>
-                <AppLink href={link.href} className={linkClass}>
+                <AppLink
+                  href={link.href}
+                  dir={link.ltr ? "ltr" : undefined}
+                  className={linkClass}
+                >
                   {link.label}
                 </AppLink>
               </li>
