@@ -49,7 +49,7 @@ export function Footer() {
 
           {footerLinks.map((group) => (
             <div key={group.title}>
-              <h3 className="font-cairo mb-4 text-lg font-bold text-white">
+              <h3 className="font-heading mb-4 text-lg font-bold text-white">
                 {group.title}
               </h3>
               <ul className="space-y-3">

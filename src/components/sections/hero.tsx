@@ -67,7 +67,7 @@ export function Hero() {
 
           <motion.h1
             variants={staggerContainer(0.07)}
-            className="font-cairo mt-6 text-4xl leading-normal font-bold md:text-6xl md:leading-snug"
+            className="font-heading mt-6 text-4xl leading-normal font-bold md:text-6xl md:leading-snug"
           >
             {hero.title.map((line) => (
               <span
@@ -124,7 +124,7 @@ export function Hero() {
                 {/* LTR keeps the "+" after the number */}
                 <dd
                   dir="ltr"
-                  className="font-cairo text-2xl font-bold md:text-3xl"
+                  className="font-heading text-2xl font-bold md:text-3xl"
                 >
                   {stat.value}
                 </dd>

@@ -1,30 +1,8 @@
 @import "tailwindcss";
 
-@font-face {
-  font-family: "Expo Arabic";
-  src: url("../assets/fonts/expo-arabic-medium.ttf") format("truetype");
-  font-weight: 500;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Cairo";
-  src: url("../assets/fonts/cairo-variable.ttf") format("truetype");
-  font-weight: 200 1000;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Alyamama";
-  src: url("../assets/fonts/alyamama-semibold.ttf") format("truetype");
-  font-weight: 600;
-  font-display: swap;
-}
-
 @theme {
-  --font-sans: "Expo Arabic", ui-sans-serif, system-ui, sans-serif;
-  --font-cairo: "Cairo", ui-sans-serif, system-ui, sans-serif;
-  --font-alyamama: "Alyamama", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Cairo Variable", ui-sans-serif, system-ui, sans-serif;
 
   --color-brand: #d99b46;
   --color-brand-hover: color-mix(in oklab, var(--color-brand) 85%, black);
