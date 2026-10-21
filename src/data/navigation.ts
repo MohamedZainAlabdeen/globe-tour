@@ -1,5 +1,5 @@
 import { site } from "./site";
-import { telHref } from '@/lib/format'
+import { telHref } from "@/lib/format";
 export type NavLink = { label: string; href: string; ltr?: boolean };
 export type FooterGroup = { title: string; links: NavLink[] };
 

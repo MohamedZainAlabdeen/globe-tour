@@ -22,4 +22,4 @@ export const maskReveal: Variants = {
   visible: { y: 0, transition: { duration: 0.9, ease: easeOutExpo } },
 };
 
-export const viewportOnce = { once: true, margin: '-80px' } as const
+export const viewportOnce = { once: true, margin: "-80px" } as const;
