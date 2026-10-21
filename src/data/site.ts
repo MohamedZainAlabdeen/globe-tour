@@ -13,6 +13,7 @@ export const site = {
   credit: "Developed by MohamedZain",
   contact: {
     phones: ["+212 600 000 000", "+212 500 000 000"],
+    whatsapp: "212600000000",
     email: "contact@example.com",
   },
 };
@@ -32,5 +33,10 @@ export const socialLinks: SocialLink[] = [
     platform: "whatsapp",
     label: "WhatsApp",
     href: "https://wa.me/212600000000",
+  },
+  {
+    platform: "whatsapp",
+    label: "WhatsApp",
+    href: `https://wa.me/${site.contact.whatsapp}`,
   },
 ];

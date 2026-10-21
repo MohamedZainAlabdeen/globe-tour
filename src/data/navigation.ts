@@ -1,5 +1,5 @@
 import { site } from "./site";
-
+import { telHref } from '@/lib/format'
 export type NavLink = { label: string; href: string; ltr?: boolean };
 export type FooterGroup = { title: string; links: NavLink[] };
 
@@ -42,7 +42,7 @@ export const footerLinks: FooterGroup[] = [
     links: [
       ...site.contact.phones.map((phone) => ({
         label: phone,
-        href: `tel:${phone.replace(/\s/g, "")}`,
+        href: telHref(phone),
         ltr: true,
       })),
       {
