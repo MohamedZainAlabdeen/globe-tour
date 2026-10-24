@@ -4,10 +4,12 @@ import { Container } from "./container";
 
 type SectionProps = ComponentProps<"section"> & {
   tone?: "default" | "surface";
+  spacing?: "default" | "none";
 };
 
 export function Section({
   tone = "default",
+  spacing = "default",
   className,
   children,
   ...props
@@ -15,7 +17,7 @@ export function Section({
   return (
     <section
       className={cn(
-        "py-16 md:py-24",
+        spacing === "default" && "py-16 md:py-24",
         tone === "surface" && "bg-surface",
         className,
       )}

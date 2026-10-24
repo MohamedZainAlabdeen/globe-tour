@@ -11,8 +11,7 @@ import { whatsappUrl } from "@/lib/whatsapp";
 
 export function Support() {
   return (
-    // Vertical spacing comes from the neighbouring sections
-    <Section id="support" className="py-0">
+    <Section id="support" spacing="none" className="pb-16 md:pb-24">
       <Reveal className="relative isolate overflow-hidden rounded-3xl px-6 py-14 text-white md:px-16 md:py-20">
         <img
           src={supportImage}

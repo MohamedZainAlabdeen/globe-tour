@@ -8,7 +8,7 @@ export const navLinks: NavLink[] = [
   { label: "من نحن", href: "#about" },
   { label: "خدماتنا", href: "#services" },
   { label: "أحدث العروض", href: "#packages" },
-  { label: "المدونة", href: "#blog" },
+  { label: "الأسئلة الشائعة", href: "#faq" },
 ];
 
 export const navCta: NavLink = { label: "تواصل معنا", href: "#support" };
@@ -33,8 +33,8 @@ export const footerLinks: FooterGroup[] = [
     links: [
       { label: "عن الوكالة", href: "#about" },
       { label: "أحدث العروض", href: "#packages" },
-      { label: "الأسئلة الشائعة", href: "#support" },
-      { label: "المدونة", href: "#blog" },
+      { label: "آراء المسافرين", href: "#testimonials" },
+      { label: "الأسئلة الشائعة", href: "#faq" },
     ],
   },
   {

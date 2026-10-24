@@ -18,6 +18,14 @@
 
   /* Max content width, used as max-w-page */
   --container-page: 81.5rem;
+
+  --animate-marquee: marquee 40s linear infinite;
+
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
 }
 
 @layer base {

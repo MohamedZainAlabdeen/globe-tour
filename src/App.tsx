@@ -6,6 +6,9 @@ import { About } from "@/components/sections/about";
 import { Services } from "@/components/sections/services";
 import { Packages } from "./components/sections/packages";
 import { Support } from "./components/sections/support";
+import { Testimonials } from "./components/sections/testimonials";
+import { Partners } from "./components/sections/partners";
+import { Faq } from "./components/sections/faq";
 
 export default function App() {
   return (
@@ -16,6 +19,9 @@ export default function App() {
         <About />
         <Services />
         <Packages />
+        <Testimonials />
+        <Partners />
+        <Faq />
         <Support />
       </main>
       <Footer />
