@@ -1,4 +1,5 @@
 import { useCallback, useState } from "react";
+import { useLocation } from "react-router";
 import { Menu } from "lucide-react";
 import logo from "@/assets/images/logo.webp";
 import { AppLink } from "@/components/ui/app-link";
@@ -12,7 +13,8 @@ import { MobileMenu } from "./mobile-menu";
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const scrolled = useScrolled();
+  const { pathname } = useLocation();
+  const solid = useScrolled() || pathname !== "/";
   const closeMenu = useCallback(() => setMenuOpen(false), []);
 
   return (
@@ -20,13 +22,13 @@ export function Header() {
       <header
         className={cn(
           "fixed inset-x-0 top-0 z-40 transition-all duration-300",
-          scrolled ? "bg-white/85 py-3 shadow-sm backdrop-blur-lg" : "py-5",
+          solid ? "bg-white/85 py-3 shadow-sm backdrop-blur-lg" : "py-5",
         )}
       >
         <Container className="flex items-center justify-between gap-6">
-          <a href="#home" aria-label={site.name}>
+          <AppLink href="/#home" aria-label={site.name}>
             <img src={logo} alt={site.name} className="h-12 w-auto md:h-14" />
-          </a>
+          </AppLink>
 
           <nav aria-label="التنقل الرئيسي" className="hidden lg:block">
             <ul className="flex items-center gap-8">
@@ -36,7 +38,7 @@ export function Header() {
                     href={link.href}
                     className={cn(
                       "hover:text-brand font-medium transition-colors",
-                      scrolled ? "text-ink" : "text-white/90",
+                      solid ? "text-ink" : "text-white/90",
                     )}
                   >
                     {link.label}
@@ -61,7 +63,7 @@ export function Header() {
               aria-expanded={menuOpen}
               className={cn(
                 "grid size-11 place-items-center rounded-xl lg:hidden",
-                scrolled ? "text-ink" : "text-white",
+                solid ? "text-ink" : "text-white",
               )}
             >
               <Menu className="size-6" />
