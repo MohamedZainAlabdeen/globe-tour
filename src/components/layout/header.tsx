@@ -1,6 +1,6 @@
 import { useCallback, useState } from "react";
 import { Menu } from "lucide-react";
-import logo from "@/assets/images/logo.png";
+import logo from "@/assets/images/logo.webp";
 import { AppLink } from "@/components/ui/app-link";
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";

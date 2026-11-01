@@ -1,7 +1,7 @@
 import { Fragment, useRef } from "react";
 import { ChevronDown } from "lucide-react";
 import { motion, useScroll, useTransform } from "motion/react";
-import heroImage from "@/assets/images/hero-banner.jpg";
+import heroImage from "@/assets/images/hero-banner.webp";
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { hero } from "@/data/hero";

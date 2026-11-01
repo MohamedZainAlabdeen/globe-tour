@@ -4,7 +4,7 @@ import {
   SiInstagram,
   SiWhatsapp,
 } from "@icons-pack/react-simple-icons";
-import logo from "@/assets/images/logo.png";
+import logo from "@/assets/images/logo.webp";
 import { AppLink } from "@/components/ui/app-link";
 import { Container } from "@/components/ui/container";
 import { footerLinks, legalLinks } from "@/data/navigation";

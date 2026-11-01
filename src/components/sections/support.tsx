@@ -1,6 +1,6 @@
 import { SiWhatsapp } from "@icons-pack/react-simple-icons";
 import { Phone } from "lucide-react";
-import supportImage from "@/assets/images/support.png";
+import supportImage from "@/assets/images/support.webp";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/ui/reveal";
 import { Section } from "@/components/ui/section";

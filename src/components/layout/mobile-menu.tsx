@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import { X } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
-import logo from "@/assets/images/logo.png";
+import logo from "@/assets/images/logo.webp";
 import { AppLink } from "@/components/ui/app-link";
 import { Button } from "@/components/ui/button";
 import { navCta, navLinks } from "@/data/navigation";

@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import aboutImage from "@/assets/images/about.jpg";
+import aboutImage from "@/assets/images/about.webp";
 import { Button } from "@/components/ui/button";
 import { CountUp } from "@/components/ui/count-up";
 import { IconBadge } from "@/components/ui/icon-badge";
