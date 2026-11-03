@@ -1,12 +1,4 @@
-import {
-  Headset,
-  HeartHandshake,
-  Package,
-  ShieldCheck,
-  type LucideIcon,
-} from "lucide-react";
-
-export type Feature = { icon: LucideIcon; title: string; text: string };
+export type Feature = { title: string; text: string };
 
 export const about = {
   eyebrow: "من نحن",
@@ -18,26 +10,23 @@ export const about = {
   badge: { to: 10, suffix: "+", label: "سنوات من الخبرة" },
   features: [
     {
-      icon: Package,
       title: "باقة عروض متنوعة",
       text: "برامج عمرة وحج ورحلات سياحية بأسعار واضحة تناسب مختلف الميزانيات.",
     },
     {
-      icon: ShieldCheck,
       title: "خبرة مهنية موثوقة",
       text: "فريق يعرف تفاصيل كل مرحلة من مراحل الرحلة وينظمها بدقة.",
     },
     {
-      icon: Headset,
       title: "تواصل وتوجيه دائم",
       text: "نجيب عن أسئلتكم قبل السفر وأثناءه وبعده، على مدار الساعة.",
     },
     {
-      icon: HeartHandshake,
       title: "زبائن يثقون بنا",
       text: "آلاف المسافرين الراضين عادوا إلينا ونصحوا بنا أقاربهم.",
     },
   ] satisfies Feature[],
+  statsLabel: "أرقام الوكالة",
   stats: [
     { to: 120, suffix: "+", label: "رحلة منظمة سنوياً" },
     { to: 98, suffix: "%", label: "نسبة رضا الزبائن" },
