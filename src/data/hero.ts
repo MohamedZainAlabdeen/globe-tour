@@ -9,8 +9,8 @@ export const hero = {
   primaryCta: { label: "اكتشف عروضنا", href: "#packages" },
   secondaryCta: { label: "تحدث إلينا", href: "#support" },
   stats: [
-    { value: "10+", label: "سنوات من الخبرة" },
-    { value: "7k+", label: "زبون راضٍ" },
-    { value: "24/7", label: "مرافقة ودعم" },
+    { to: 10, suffix: "+", label: "سنوات من الخبرة" },
+    { to: 7000, suffix: "+", label: "مسافر رافقناهم" },
+    { to: 24, suffix: "/7", label: "دعم ومرافقة" },
   ],
 };
