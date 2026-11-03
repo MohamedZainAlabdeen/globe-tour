@@ -85,7 +85,11 @@ export function About() {
               className="divide-ink/10 border-ink/10 mt-10 divide-y border-y"
             >
               {about.features.map(({ title, text }, index) => (
-                <motion.li key={title} variants={fadeUp} className="flex gap-6 py-6">
+                <motion.li
+                  key={title}
+                  variants={fadeUp}
+                  className="flex gap-6 py-6"
+                >
                   <span
                     aria-hidden
                     dir="ltr"
@@ -120,7 +124,7 @@ export function About() {
       >
         <div
           aria-hidden
-          className="bg-star-pattern absolute inset-0 -z-10 opacity-[0.06] [mask-image:radial-gradient(ellipse_80%_100%_at_50%_50%,black,transparent)]"
+          className="bg-star-pattern absolute inset-0 -z-10 [mask-image:radial-gradient(ellipse_80%_100%_at_50%_50%,black,transparent)] opacity-[0.06]"
         />
         <div
           aria-hidden
