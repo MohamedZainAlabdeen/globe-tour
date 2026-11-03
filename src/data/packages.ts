@@ -10,6 +10,7 @@ export type TravelPackage = {
   price: number;
   image: string;
   features: string[];
+  featured?: boolean;
 };
 
 export const packagesIntro = {
@@ -34,6 +35,7 @@ export const packages: TravelPackage[] = [
     price: 95000,
     image: hajjImage,
     features: includedFeatures,
+    featured: true,
   },
   {
     id: "mawlid",
