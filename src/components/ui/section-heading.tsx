@@ -15,24 +15,30 @@ export function SectionHeading({
   align = "center",
   className,
 }: SectionHeadingProps) {
+  const centered = align === "center";
+
   return (
     <div
       className={cn(
-        "flex flex-col gap-3",
-        align === "center" && "items-center text-center",
+        "flex flex-col gap-4",
+        centered && "items-center text-center",
         className,
       )}
     >
       {eyebrow && (
-        <span className="bg-brand-soft text-brand rounded-full px-4 py-1 text-sm">
+        <span className="text-brand flex items-center gap-3 text-sm font-medium">
+          <span aria-hidden className="bg-brand h-px w-8" />
           {eyebrow}
+          {centered && <span aria-hidden className="bg-brand h-px w-8" />}
         </span>
       )}
-      <h2 className="font-cairo text-ink-strong text-3xl font-bold md:text-4xl">
+      <h2 className="font-display text-ink-strong text-4xl leading-[1.4] font-bold md:text-5xl">
         {title}
       </h2>
       {description && (
-        <p className="text-muted max-w-2xl md:text-lg">{description}</p>
+        <p className="text-muted max-w-2xl leading-loose md:text-lg">
+          {description}
+        </p>
       )}
     </div>
   );

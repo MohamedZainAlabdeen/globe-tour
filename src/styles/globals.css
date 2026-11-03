@@ -10,7 +10,7 @@
   --color-brand-soft: color-mix(in oklab, var(--color-brand) 10%, transparent);
   --color-accent: #1eb88e;
   --color-accent-alt: #00d084;
-  --color-surface: #f8f8f8;
+  --color-surface: #f8f4ed;
   --color-muted: #717171;
   --color-ink: #3a3a3a;
   --color-ink-strong: #0f0f0f;
@@ -22,11 +22,19 @@
 
   --animate-marquee: marquee 40s linear infinite;
 
-  @keyframes marquee {
+  --animate-spin-slow: spin-slow 24s linear infinite;
+
+  @keyframes spin-slow {
     to {
-      transform: translateX(-50%);
+      transform: rotate(360deg);
     }
   }
+
+    @keyframes marquee {
+      to {
+        transform: translateX(-50%);
+      }
+    }
 }
 
 @layer base {
