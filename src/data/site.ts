@@ -14,6 +14,7 @@ export const site = {
   contact: {
     phones: ["+212 600 000 000", "+212 500 000 000"],
     whatsapp: "212600000000",
+    city: "وجدة، المغرب",
     email: "contact@example.com",
   },
 };
