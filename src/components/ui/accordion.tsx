@@ -12,20 +12,14 @@ export function Accordion({ items }: { items: AccordionItem[] }) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <div className="space-y-3">
+    <div className="divide-ink/10 border-ink/10 divide-y border-y">
       {items.map((item, index) => {
         const open = openIndex === index;
         const triggerId = `${baseId}-trigger-${index}`;
         const panelId = `${baseId}-panel-${index}`;
 
         return (
-          <div
-            key={item.question}
-            className={cn(
-              "rounded-2xl border bg-white transition-colors",
-              open ? "border-brand/40 shadow-card" : "border-ink/10",
-            )}
-          >
+          <div key={item.question}>
             <h3>
               <button
                 id={triggerId}
@@ -33,18 +27,47 @@ export function Accordion({ items }: { items: AccordionItem[] }) {
                 aria-expanded={open}
                 aria-controls={panelId}
                 onClick={() => setOpenIndex(open ? null : index)}
-                className="font-heading text-ink-strong flex w-full items-center justify-between gap-4 p-5 text-start font-bold"
+                className="group flex w-full items-center gap-5 py-6 text-start"
               >
-                {item.question}
-                <Plus
+                <span
+                  aria-hidden
+                  dir="ltr"
+                  className={cn(
+                    "font-display w-8 shrink-0 text-xl transition-colors duration-300",
+                    open ? "text-brand" : "text-ink/30",
+                  )}
+                >
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <span
+                  className={cn(
+                    "font-display grow text-xl font-bold transition-colors duration-300 md:text-2xl",
+                    open
+                      ? "text-ink-strong"
+                      : "text-ink/80 group-hover:text-ink-strong",
+                  )}
+                >
+                  {item.question}
+                </span>
+                <span
                   aria-hidden
                   className={cn(
-                    "text-brand size-5 shrink-0 transition-transform duration-300",
-                    open && "rotate-45",
+                    "grid size-9 shrink-0 place-items-center rounded-full border transition-colors duration-300",
+                    open
+                      ? "border-brand bg-brand text-white"
+                      : "border-ink/15 text-ink group-hover:border-brand",
                   )}
-                />
+                >
+                  <Plus
+                    className={cn(
+                      "size-4 transition-transform duration-300",
+                      open && "rotate-45",
+                    )}
+                  />
+                </span>
               </button>
             </h3>
+
             <AnimatePresence initial={false}>
               {open && (
                 <motion.div
@@ -54,10 +77,10 @@ export function Accordion({ items }: { items: AccordionItem[] }) {
                   initial={{ height: 0, opacity: 0 }}
                   animate={{ height: "auto", opacity: 1 }}
                   exit={{ height: 0, opacity: 0 }}
-                  transition={{ duration: 0.3, ease: easeOutExpo }}
+                  transition={{ duration: 0.35, ease: easeOutExpo }}
                   className="overflow-hidden"
                 >
-                  <p className="text-muted px-5 pb-5 leading-loose">
+                  <p className="text-muted ps-13 pe-14 pb-6 leading-loose">
                     {item.answer}
                   </p>
                 </motion.div>

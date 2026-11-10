@@ -14,7 +14,7 @@ export function Faq() {
           <SectionHeading align="start" {...faqIntro} />
           <Button
             href={whatsappUrl(faqCta.message)}
-            variant="soft"
+            variant="outline"
             arrow
             className="mt-8"
           >
