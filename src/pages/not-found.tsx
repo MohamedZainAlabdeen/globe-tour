@@ -7,18 +7,28 @@ export function NotFoundPage() {
   useDocumentTitle(`الصفحة غير موجودة | ${site.name}`);
 
   return (
-    <Section spacing="none" className="pt-40 pb-24">
+    <Section
+      spacing="none"
+      className="bg-ink-strong relative isolate flex min-h-svh items-center overflow-hidden pt-24 text-white"
+    >
+      <div
+        aria-hidden
+        className="bg-star-pattern absolute inset-0 -z-10 opacity-[0.06] [mask-image:radial-gradient(ellipse_60%_60%_at_50%_50%,black,transparent)]"
+      />
       <div className="mx-auto max-w-md text-center">
-        <p dir="ltr" className="font-heading text-brand text-7xl font-bold">
+        <p
+          dir="ltr"
+          className="font-display text-brand text-9xl leading-none font-bold"
+        >
           404
         </p>
-        <h1 className="font-heading text-ink-strong mt-4 text-2xl font-bold">
+        <h1 className="font-display mt-6 text-4xl font-bold">
           الصفحة غير موجودة
         </h1>
-        <p className="text-muted mt-3">
+        <p className="mt-4 leading-loose text-white/60">
           ربما تغيّر الرابط أو لم تعد الصفحة متاحة.
         </p>
-        <Button href="/" className="mt-8" arrow>
+        <Button href="/" size="lg" className="mt-10" arrow>
           العودة إلى الرئيسية
         </Button>
       </div>
