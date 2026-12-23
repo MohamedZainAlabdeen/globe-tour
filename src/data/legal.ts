@@ -85,3 +85,14 @@ export const terms: LegalDocument = {
     },
   ],
 };
+
+export const legalLabels = {
+  eyebrow: "معلومات قانونية",
+  updated: "آخر تحديث",
+  contents: "المحتويات",
+  back: "العودة إلى الرئيسية",
+  contactTitle: "لديكم سؤال حول هذه الصفحة؟",
+  contactText: "يسعدنا توضيح أي نقطة قبل الحجز.",
+  contactCta: "تواصلوا معنا",
+  contactMessage: "مرحباً، لدي سؤال حول سياسة الوكالة.",
+};
