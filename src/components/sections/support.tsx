@@ -1,4 +1,4 @@
-import { SiWhatsapp } from "@icons-pack/react-simple-icons";
+import SiWhatsapp from "@icons-pack/react-simple-icons/icons/SiWhatsapp";
 import { Phone } from "lucide-react";
 import supportImage from "@/assets/images/support.webp";
 import { AppLink } from "@/components/ui/app-link";

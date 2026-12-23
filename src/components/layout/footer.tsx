@@ -1,9 +1,7 @@
 import type { ComponentType } from "react";
-import {
-  SiFacebook,
-  SiInstagram,
-  SiWhatsapp,
-} from "@icons-pack/react-simple-icons";
+import SiFacebook from "@icons-pack/react-simple-icons/icons/SiFacebook";
+import SiInstagram from "@icons-pack/react-simple-icons/icons/SiInstagram";
+import SiWhatsapp from "@icons-pack/react-simple-icons/icons/SiWhatsapp";
 import logo from "@/assets/images/logo.webp";
 import { AppLink } from "@/components/ui/app-link";
 import { Container } from "@/components/ui/container";
