@@ -6,4 +6,23 @@ import { defineConfig } from "vite";
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   resolve: { alias: { "@": path.resolve(import.meta.dirname, "./src") } },
+
+  build: {
+    rolldownOptions: {
+      output: {
+        // Long-lived libraries get their own files so content edits keep them cached
+        codeSplitting: {
+          groups: [
+            {
+              name: "react-vendor",
+              test: /node_modules[\\/](react|react-dom|react-router|scheduler)[\\/]/,
+            },
+            { name: "motion", test: /node_modules[\\/]motion/ },
+          ],
+        },
+      },
+    },
+  },
 });
+
+
