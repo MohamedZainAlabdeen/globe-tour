@@ -47,7 +47,7 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
         >
           <div
             aria-hidden
-            className="bg-star-pattern pointer-events-none absolute inset-0 opacity-[0.06] [mask-image:radial-gradient(ellipse_80%_60%_at_20%_80%,black,transparent)]"
+            className="bg-star-pattern pointer-events-none absolute inset-0 [mask-image:radial-gradient(ellipse_80%_60%_at_20%_80%,black,transparent)] opacity-[0.06]"
           />
 
           <div className="relative flex items-center justify-between">

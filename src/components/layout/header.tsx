@@ -67,7 +67,9 @@ export function Header() {
                       aria-current={current ? "location" : undefined}
                       className={cn(
                         "relative block py-2 text-sm font-medium transition-colors duration-300",
-                        current ? "text-white" : "text-white/65 hover:text-white",
+                        current
+                          ? "text-white"
+                          : "text-white/65 hover:text-white",
                       )}
                     >
                       {link.label}

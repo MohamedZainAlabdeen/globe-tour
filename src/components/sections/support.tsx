@@ -35,11 +35,11 @@ export function Support() {
         alt=""
         loading="lazy"
         decoding="async"
-        className="absolute inset-0 -z-20 size-full object-cover opacity-30 mix-blend-multiply grayscale [mask-image:linear-gradient(to_right,black,transparent_65%)]"
+        className="absolute inset-0 -z-20 size-full [mask-image:linear-gradient(to_right,black,transparent_65%)] object-cover opacity-30 mix-blend-multiply grayscale"
       />
       <div
         aria-hidden
-        className="bg-star-pattern-dark absolute inset-0 -z-10 opacity-[0.1] [mask-image:linear-gradient(to_left,black,transparent_80%)]"
+        className="bg-star-pattern-dark absolute inset-0 -z-10 [mask-image:linear-gradient(to_left,black,transparent_80%)] opacity-[0.1]"
       />
 
       <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-20">
@@ -63,11 +63,7 @@ export function Support() {
               <SiWhatsapp aria-hidden className="size-5" />
               {support.whatsappLabel}
             </Button>
-            <Button
-              href={telHref(phones[0])}
-              variant="outline-dark"
-              size="lg"
-            >
+            <Button href={telHref(phones[0])} variant="outline-dark" size="lg">
               <Phone aria-hidden className="size-5" />
               {support.callLabel}
             </Button>

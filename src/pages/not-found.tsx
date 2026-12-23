@@ -13,7 +13,7 @@ export function NotFoundPage() {
     >
       <div
         aria-hidden
-        className="bg-star-pattern absolute inset-0 -z-10 opacity-[0.06] [mask-image:radial-gradient(ellipse_60%_60%_at_50%_50%,black,transparent)]"
+        className="bg-star-pattern absolute inset-0 -z-10 [mask-image:radial-gradient(ellipse_60%_60%_at_50%_50%,black,transparent)] opacity-[0.06]"
       />
       <div className="mx-auto max-w-md text-center">
         <p

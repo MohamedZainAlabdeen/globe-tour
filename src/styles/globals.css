@@ -31,10 +31,10 @@
   }
 
   @keyframes marquee {
-  to {
-    transform: translateX(-100%);
+    to {
+      transform: translateX(-100%);
+    }
   }
-}
 }
 
 @layer base {

@@ -58,7 +58,7 @@ export function Testimonials() {
     >
       <div
         aria-hidden
-        className="bg-star-pattern absolute inset-0 -z-10 opacity-[0.05] [mask-image:radial-gradient(ellipse_70%_80%_at_75%_50%,black,transparent)]"
+        className="bg-star-pattern absolute inset-0 -z-10 [mask-image:radial-gradient(ellipse_70%_80%_at_75%_50%,black,transparent)] opacity-[0.05]"
       />
 
       <Reveal>
@@ -94,7 +94,7 @@ export function Testimonials() {
                 tabIndex={selected ? 0 : -1}
                 onClick={() => setActive(index)}
                 className={cn(
-                  "flex shrink-0 items-center gap-4 border-b-2 pb-3 text-start transition-colors duration-300 lg:border-b-0 lg:border-e-2 lg:py-5 lg:pe-6",
+                  "flex shrink-0 items-center gap-4 border-b-2 pb-3 text-start transition-colors duration-300 lg:border-e-2 lg:border-b-0 lg:py-5 lg:pe-6",
                   selected
                     ? "border-brand"
                     : "border-white/10 hover:border-white/30",
@@ -136,7 +136,7 @@ export function Testimonials() {
         >
           <span
             aria-hidden
-            className="font-display text-brand/20 pointer-events-none absolute -top-12 start-0 text-[12rem] leading-none select-none"
+            className="font-display text-brand/20 pointer-events-none absolute start-0 -top-12 text-[12rem] leading-none select-none"
           >
             “
           </span>

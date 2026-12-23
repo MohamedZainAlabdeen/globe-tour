@@ -1,73 +1,100 @@
-# React + TypeScript + Vite
+# Globe Tour
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Landing page for Globe Tour, a travel agency in Oujda specialising in Umrah, Hajj and tourism trips. Arabic (RTL) only.
 
-Currently, two official plugins are available:
+> Client project, published with the client's permission as a portfolio piece. All texts, prices, reviews and contact details are placeholders.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Stack
 
-## React Compiler
+React 19 · TypeScript · Vite · Tailwind CSS v4 · Motion · React Router · Lucide
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Getting started
 
-## Expanding the ESLint configuration
+Requires Node.js 22.12 or newer (see `.nvmrc`).
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(["dist"]),
-  {
-    files: ["**/*.{ts,tsx}"],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ["./tsconfig.node.json", "./tsconfig.app.json"],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-]);
+```bash
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+| Script              | Purpose                                           |
+| ------------------- | ------------------------------------------------- |
+| `npm run dev`       | Start the dev server                              |
+| `npm run build`     | Type-check and build for production               |
+| `npm run preview`   | Serve the production build locally                |
+| `npm run lint`      | Run ESLint                                        |
+| `npm run format`    | Format everything with Prettier                   |
+| `npm run typecheck` | Type-check only                                   |
+| `npm run images`    | Convert jpg/png to webp (`-- --clean` applies it) |
 
-```js
-// eslint.config.js
-import reactX from "eslint-plugin-react-x";
-import reactDom from "eslint-plugin-react-dom";
+## Project structure
 
-export default defineConfig([
-  globalIgnores(["dist"]),
-  {
-    files: ["**/*.{ts,tsx}"],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs["recommended-typescript"],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ["./tsconfig.node.json", "./tsconfig.app.json"],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-]);
 ```
+src/
+├── components/
+│   ├── layout/     Header, mobile menu, footer, root layout, scroll manager
+│   ├── sections/   One file per landing page section
+│   └── ui/         Reusable primitives (Button, Section, Accordion, Reveal...)
+├── data/           All site content (texts, links, prices, contact details)
+├── hooks/          Shared hooks
+├── lib/            Helpers (cn, motion variants, formatters, whatsapp)
+├── pages/          Route components (home, privacy, terms, not found)
+├── assets/         Images (partners/ is read automatically)
+└── styles/         globals.css: design tokens (@theme), patterns, base styles
+```
+
+## Editing content
+
+Texts and numbers live in `src/data/`, not inside components:
+
+- Contact details and social links: `data/site.ts`
+- Navigation and footer links: `data/navigation.ts`
+- Section content: `data/hero.ts`, `about.ts`, `services.ts`, `packages.ts`, `testimonials.ts`, `faq.ts`, `support.ts`
+- Legal pages: `data/legal.ts`
+- Partner logos: drop image files into `src/assets/images/partners/` (the file name becomes the alt text)
+
+To mark the main offer in the packages section, set `featured: true` on one item in `data/packages.ts`.
+
+## Visual identity
+
+- Gold (`brand`) on warm black (`ink-strong`), with an ivory `surface` for alternating sections.
+- Arch-shaped images echo mihrab architecture; the eight-pointed star (`bg-star-pattern`, `StarMark`) is the recurring ornament.
+- Amiri for display text, IBM Plex Sans Arabic for body text, Cairo for small headings.
+
+## Design tokens
+
+Colors, fonts, shadows and the content width are tokens in `src/styles/globals.css` (`@theme`). Use the semantic names (`bg-brand`, `text-ink`, `text-muted`, `bg-surface`, `max-w-page`, `font-display`) instead of raw values. Motion helpers live in `src/lib/motion.ts`.
+
+## Images
+
+Run `npm run images` after adding jpg or png files: it converts them to webp and prints the size change. Add `-- --clean` to update imports and remove the originals. Prefer portrait photos for the arch-shaped slots (hero and about).
+
+## Conventions
+
+- Conventional Commits (`feat:`, `fix:`, `refactor:`...), one logical change per commit.
+- Code comments in English, short and only where they add information.
+- Kebab-case file names and named exports.
+- Prefer logical Tailwind utilities (`ms-`, `ps-`, `start-`) over left/right.
+
+## Deployment
+
+The app is a single-page app with client-side routes (`/privacy`, `/terms`), so the host must serve `index.html` for every path.
+
+Cloudflare Pages (recommended):
+
+- Build command: `npm run build`
+- Output directory: `dist`
+- Node version: read from `.nvmrc`
+- No rewrite file is needed; Pages treats the project as an SPA automatically.
+
+Netlify needs `public/_redirects` containing `/*  /index.html  200`. Vercel needs a rewrite of every path to `/index.html`.
+
+## Before launch
+
+- [ ] Replace placeholder contact details, social links and WhatsApp number (`data/site.ts`)
+- [ ] Replace sample prices, offers and package photos (`data/packages.ts`)
+- [ ] Replace placeholder reviews, FAQ answers and legal text, and review the legal pages with a lawyer
+- [ ] Replace the hero and about photos with high-resolution portrait images
+- [ ] Add the real partner logos to `src/assets/images/partners/`
+- [ ] Set the real domain in `index.html` (canonical, Open Graph, JSON-LD)
+- [ ] Add `public/og-image.jpg` (1200×630) and `public/favicon.png`

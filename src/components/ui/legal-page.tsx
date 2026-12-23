@@ -26,7 +26,7 @@ export function LegalPage({ title, updated, sections }: LegalDocument) {
       >
         <div
           aria-hidden
-          className="bg-star-pattern absolute inset-0 -z-10 opacity-[0.06] [mask-image:radial-gradient(ellipse_70%_90%_at_20%_30%,black,transparent)]"
+          className="bg-star-pattern absolute inset-0 -z-10 [mask-image:radial-gradient(ellipse_70%_90%_at_20%_30%,black,transparent)] opacity-[0.06]"
         />
         <Reveal>
           <AppLink
