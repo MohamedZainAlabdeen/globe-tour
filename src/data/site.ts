@@ -33,11 +33,6 @@ export const socialLinks: SocialLink[] = [
   {
     platform: "whatsapp",
     label: "WhatsApp",
-    href: "https://wa.me/212600000000",
-  },
-  {
-    platform: "whatsapp",
-    label: "WhatsApp",
     href: `https://wa.me/${site.contact.whatsapp}`,
   },
 ];
