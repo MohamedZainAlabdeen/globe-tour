@@ -6,7 +6,7 @@ import logo from "@/assets/images/logo.webp";
 import { AppLink } from "@/components/ui/app-link";
 import { Container } from "@/components/ui/container";
 import { footerLinks, legalLinks } from "@/data/navigation";
-import { site, socialLinks, type SocialPlatform } from "@/data/site";
+import { developer, site, socialLinks, type SocialPlatform } from "@/data/site";
 
 const socialIcons: Record<
   SocialPlatform,
@@ -84,7 +84,15 @@ export function Footer() {
               </li>
             ))}
           </ul>
-          <p>{site.credit}</p>
+          <p>
+            تصميم وتطوير{" "}
+            <AppLink
+              href={developer.url}
+              className="hover:text-brand text-white transition-colors"
+            >
+              {developer.name}
+            </AppLink>
+          </p>
         </div>
       </Container>
     </footer>

@@ -99,3 +99,9 @@ Netlify needs `public/_redirects` containing `/*  /index.html  200`. Vercel need
 - [ ] Set the real domain in `index.html` (canonical, Open Graph, JSON-LD)
 - [ ] Add `public/og-image.jpg` (1200×630) and `public/favicon.png`
 - [ ] Remove `noindex` from `index.html` and replace `public/robots.txt` with an allowing version
+
+## Credits
+
+Designed and developed by [MohamedZain](https://github.com/MohamedZainAlabdeen/).
+
+The site content, name and logo belong to the client. The source code is published for portfolio purposes only; see `LICENSE`.

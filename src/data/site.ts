@@ -10,7 +10,6 @@ export const site = {
   name: "Globe Tour",
   description:
     "وكالة أسفار بوجدة متخصصة في العمرة والحج والرحلات السياحية، نرافقكم في كل خطوة من التحضير إلى العودة.",
-  credit: "Developed by MohamedZain",
   contact: {
     phones: ["+212 600 000 000", "+212 500 000 000"],
     whatsapp: "212600000000",
@@ -36,3 +35,8 @@ export const socialLinks: SocialLink[] = [
     href: `https://wa.me/${site.contact.whatsapp}`,
   },
 ];
+
+export const developer = {
+  name: "MohamedZain",
+  url: "https://github.com/MohamedZainAlabdeen/",
+};

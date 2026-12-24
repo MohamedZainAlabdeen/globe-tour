@@ -1,5 +1,8 @@
 {
   "name": "globe-tour",
+  "description": "Landing page for Globe Tour, a travel agency in Oujda",
+  "author": "MohamedZain",
+  "license": "UNLICENSED",
   "private": true,
   "version": "0.0.0",
   "type": "module",
