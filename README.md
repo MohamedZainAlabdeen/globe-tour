@@ -4,6 +4,8 @@ Landing page for Globe Tour, a travel agency in Oujda specialising in Umrah, Haj
 
 > Client project, published with the client's permission as a portfolio piece. All texts, prices, reviews and contact details are placeholders.
 
+**Live demo:** https://globetour-oujda.netlify.app
+
 ## Stack
 
 React 19 · TypeScript · Vite · Tailwind CSS v4 · Motion · React Router · Lucide
