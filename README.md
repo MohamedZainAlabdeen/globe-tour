@@ -98,3 +98,4 @@ Netlify needs `public/_redirects` containing `/*  /index.html  200`. Vercel need
 - [ ] Add the real partner logos to `src/assets/images/partners/`
 - [ ] Set the real domain in `index.html` (canonical, Open Graph, JSON-LD)
 - [ ] Add `public/og-image.jpg` (1200×630) and `public/favicon.png`
+- [ ] Remove `noindex` from `index.html` and replace `public/robots.txt` with an allowing version
